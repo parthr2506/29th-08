@@ -29,7 +29,7 @@ exports.signup = async (req, res, next) => {
                 message: "Email already in use"
             });
         }
-        return res.status(500).json({
+        res.status(500).json({
             success: false,
             message: "Internal Server Error"
         });
